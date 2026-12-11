@@ -9,7 +9,9 @@
   <body>
     <header>
       <div class="navbar">
-        <a href="index.html" class="logo">PHOENIX</a>
+        <a href="index.html" class="logo">
+          <img src="images/Logo2.png" alt="Logo2" />
+        </a>
         <nav>
           <a href="">Rooms & Suites</a>
           <a href="">Experience </a>
@@ -19,5 +21,93 @@
         </nav>
       </div>
     </header>
+    <main>
+      <section class="no-availability">
+        <h1>No availability at Phoenix Copenhagen</h1>
+        <p>We found available nearby hotels for your stay.</p>
+      </section>
+      <section class="recovery-content">
+        <aside class="filters">
+          <h2>Filter by</h2>
+          <div class="filter-group">
+            <h3>Area / Distance</h3>
+            <label>
+              <input type="radio" name="distance" checked />
+              Same area
+            </label>
+            <label>
+              <input type="radio" name="distance" />
+              Within 2 km
+            </label>
+            <label>
+              <input type="radio" name="distance" />
+              Other Copenhagen areas
+            </label>
+          </div>
+          <div class="filter-group">
+            <h3>Price (per night)</h3>
+          </div>
+          <div class="filter-group">
+            <h3>Hotel Type</h3>
+            <label>
+              <input type="checkbox" />
+              Classic
+            </label>
+            <label>
+              <input type="checkbox" />
+              Modern
+            </label>
+            <label>
+              <input type="checkbox" />
+              Family
+            </label>
+            <label>
+              <input type="checkbox" />
+              Pet-friendly
+            </label>
+          </div>
+        </aside>
+        <div class="recovery-results">
+          <div class="recovery-map">
+            <img src="Images/Map.jpg" alt="Map" />
+          </div>
+          <div class="alternatives">
+            <h2>Available hotels nearby</h2>
+            <p>(Part of Arp-Hansen Hotel Group)</p>
+            <small>Sorted by distance</small>
+          </div>
+          <div class="hotel-list">
+            <article class="hotel-card">
+              <img src="Images/nyhavn.jpg" alt="nyhavn" class="hotel-image" />
+              <div class="hotel-info">
+                <h3>71 Nyhavn Hotel</h3>
+                <p>(Available for your dates)</p>
+                <p><strong>0.8 km from Phoenix</strong></p>
+                <p>Modern - Waterfront</p>
+                <p><strong>From DKK1,045 / night</strong></p>
+              </div>
+              <div class="hotel-actions">
+                <a href="booking-details-71Nyhavn.html" class="continue-btn">Continue booking</a>
+                <a href="https://www.71nyhavnhotel.com/" class="see-hotel-btn" target="_blank">See hotel</a>
+              </div>
+            </article>
+            <article class="hotel-card">
+              <img src="Images/Strand.jpg" alt="strand" class="hotel-image" />
+              <div class="hotel-info">
+                <h3>Strand Hotel</h3>
+                <p>(Available for your dates)</p>
+                <p><strong>1.2 km from Phoenix</strong></p>
+                <p>Classic - Waterfront</p>
+                <p><strong>From DKK1,295 / night</strong></p>
+              </div>
+              <div class="hotel-actions">
+                <a href="booking-details-Strand.html" class="continue-btn">Continue booking</a>
+                <a href="https://www.copenhagenstrand.com/" class="see-hotel-btn" target="_blank">See hotel</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
   </body>
 </html>
