@@ -1,3 +1,22 @@
+body,
+p {
+  font-family: "dashiell-text", serif;
+  font-weight: 400;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "dashiell-fine", serif;
+  font-weight: 700;
+}
+
+button,
+.cta {
+  font-family: "dashiell-fine", serif;
+  font-weight: 700;
+}
+
 header {
   background-color: #163759;
 }
@@ -39,6 +58,10 @@ nav a {
   border-radius: 4px;
   text-decoration: none;
   font-weight: bold;
+}
+
+.burger-menu {
+  display: none;
 }
 
 body {
@@ -683,4 +706,222 @@ footer {
 .pay-btn {
   display: block;
   margin: 28px auto 0;
+}
+
+/* Responsive: tablet and mobile */
+
+@media (max-width: 768px) {
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+  }
+
+  .navbar nav {
+    display: none;
+  }
+
+  .burger-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .burger-menu span {
+    display: block;
+    width: 28px;
+    height: 2px;
+    background-color: #ffffff;
+  }
+
+  .logo img {
+    max-width: 150px;
+    height: auto;
+  }
+
+  .hero-content {
+    position: relative;
+  }
+
+  .hero-image {
+    height: 500px;
+  }
+
+  .hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .hero-content h1 {
+    top: 65%;
+    width: 100%;
+    text-align: center;
+    font-size: 34px;
+  }
+
+  .booking-search {
+    width: 92%;
+  }
+
+  .booking-item {
+    padding: 10px 8px;
+  }
+
+  .booking-item strong {
+    font-size: 14px;
+  }
+
+  .booking-item span {
+    font-size: 13px;
+  }
+
+  .search-book-btn {
+    font-size: 14px;
+    padding: 10px 8px;
+  }
+
+  .navbar nav {
+    display: none;
+  }
+
+  .burger-menu {
+    display: flex;
+  }
+
+  .rooms-content {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .rooms-text {
+    grid-column: 1 / -1;
+  }
+
+  .experience-content {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .experience-text {
+    grid-column: 1 / -1;
+  }
+
+  .location-content {
+    grid-template-columns: 1fr;
+  }
+
+  .recovery-content {
+    grid-template-columns: 1fr;
+  }
+
+  .filters {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .filters h2 {
+    grid-column: 1 / -1;
+  }
+
+  .hotel-card {
+    grid-template-columns: 180px 1fr 160px;
+  }
+}
+
+@media (max-width: 480px) {
+  .rooms-content,
+  .experience-content,
+  .location-content {
+    grid-template-columns: 1fr;
+  }
+
+  .rooms-text,
+  .experience-text {
+    grid-column: auto;
+  }
+
+  .booking-search {
+    width: 94%;
+    grid-template-columns: 1fr 1fr 1fr 1fr 70px;
+  }
+
+  .booking-item {
+    padding: 8px 5px;
+  }
+
+  .booking-item strong {
+    font-size: 12px;
+  }
+
+  .booking-item span,
+  .search-book-btn {
+    font-size: 11px;
+  }
+
+  .hero-content h1 {
+    bottom: 55px;
+    top: auto;
+    font-size: 30px;
+  }
+
+  .hero-content > p {
+    display: block;
+    bottom: 25px;
+    top: auto;
+    font-size: 15px;
+  }
+
+  .filters {
+    grid-template-columns: 1fr;
+  }
+
+  .filters h2 {
+    grid-column: auto;
+  }
+
+  .hotel-card {
+    grid-template-columns: 1fr;
+  }
+
+  .hotel-actions {
+    flex-direction: column;
+  }
+
+  .continue-btn,
+  .see-hotel-btn {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+  }
+  .selected-hotel {
+    grid-template-columns: 1fr;
+    width: 94%;
+  }
+
+  .continue-booking {
+    width: 94%;
+  }
+
+  .booking-details-content {
+    grid-template-columns: 1fr;
+    width: 94%;
+  }
+
+  .room-option {
+    grid-template-columns: 30px 1fr;
+    gap: 12px;
+  }
+
+  .room-option > div {
+    grid-column: 2;
+  }
+
+  .personal-info {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-actions {
+    flex-direction: column;
+    gap: 12px;
+  }
 }
