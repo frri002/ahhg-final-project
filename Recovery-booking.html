@@ -32,42 +32,42 @@
           <div class="filter-group">
             <h3>Area / Distance</h3>
             <label>
-              <input type="radio" name="distance" checked />
+              <input type="radio" name="area" checked />
               Same area
             </label>
             <label>
-              <input type="radio" name="distance" />
+              <input type="radio" name="area" />
               Within 2 km
             </label>
             <label>
-              <input type="radio" name="distance" />
+              <input type="radio" name="area" />
               Other Copenhagen areas
             </label>
           </div>
           <div class="filter-group">
             <h3>Price (per night)</h3>
-            <input type="range" min="800" max="1600" step="50" value="1600" />
+            <input type="range" id="price" min="700" max="1300" step="50" value="1300" />
             <div class="price-labels">
-              <span>Min</span>
-              <span>Max</span>
+              <span>DKK 700</span>
+              <span>DKK 1300</span>
             </div>
           </div>
           <div class="filter-group">
             <h3>Hotel Type</h3>
-            <label>
-              <input type="checkbox" />
+            <label for="classic">
+              <input type="checkbox" id="classic" />
               Classic
             </label>
-            <label>
-              <input type="checkbox" />
+            <label for="modern">
+              <input type="checkbox" id="modern" />
               Modern
             </label>
-            <label>
-              <input type="checkbox" />
+            <label for="family">
+              <input type="checkbox" id="family" />
               Family
             </label>
-            <label>
-              <input type="checkbox" />
+            <label for="pet-friendly">
+              <input type="checkbox" id="pet-friendly" />
               Pet-friendly
             </label>
           </div>
@@ -75,6 +75,22 @@
         <div class="recovery-results">
           <div class="recovery-map">
             <img src="Images/Map.jpg" alt="Map" />
+            <div class="hotel-pin phoenix-pin">
+              <span class="map-dot"></span>
+              <span class="map-label">Phoenix Copenhagen Hotel</span>
+            </div>
+            <div class="hotel-pin nyhavn-pin" id="nyhavn-pin">
+              <span class="map-dot"></span>
+              <span class="map-label">71 Nyhavn Hotel</span>
+            </div>
+            <div class="hotel-pin strand-pin" id="strand-pin">
+              <span class="map-dot"></span>
+              <span class="map-label">Strand Hotel</span>
+            </div>
+            <div class="hotel-pin wakeup-pin" id="wakeup-pin" style="display: none">
+              <span class="map-dot"></span>
+              <span class="map-label">Wakeup Copenhagen Borgergade</span>
+            </div>
           </div>
           <div class="alternatives">
             <h2>Available hotels nearby</h2>
@@ -82,7 +98,7 @@
             <small>Sorted by distance</small>
           </div>
           <div class="hotel-list">
-            <article class="hotel-card">
+            <article id="nyhavn-card" class="hotel-card">
               <img src="Images/nyhavn.jpg" alt="nyhavn" class="hotel-image" />
               <div class="hotel-info">
                 <h3>71 Nyhavn Hotel</h3>
@@ -96,18 +112,32 @@
                 <a href="https://www.71nyhavnhotel.com/" class="see-hotel-btn" target="_blank">See hotel</a>
               </div>
             </article>
-            <article class="hotel-card">
+            <article id="strand-card" class="hotel-card">
               <img src="Images/Strand.jpg" alt="strand" class="hotel-image" />
               <div class="hotel-info">
                 <h3>Strand Hotel</h3>
                 <p>(Available for your dates)</p>
                 <p><strong>1.2 km from Phoenix</strong></p>
                 <p>Classic - Waterfront</p>
-                <p><strong>From DKK1,295 / night</strong></p>
+                <p><strong>From DKK1,045 / night</strong></p>
               </div>
               <div class="hotel-actions">
                 <a href="booking-details-strand.html" class="continue-btn">Continue booking</a>
                 <a href="https://www.copenhagenstrand.com/" class="see-hotel-btn" target="_blank">See hotel</a>
+              </div>
+            </article>
+            <article id="wakeup-card" class="hotel-card" style="display: none">
+              <img src="Images/wakeup.jpg" alt="wakeup" class="hotel-image" />
+              <div class="hotel-info">
+                <h3>Wakeup Copenhagen Hotel</h3>
+                <p>(Available for your dates)</p>
+                <p><strong>0.5 km from Phoenix</strong></p>
+                <p>Budget - City Center</p>
+                <p><strong>From DKK795 / night</strong></p>
+              </div>
+              <div class="hotel-actions">
+                <a href="" class="continue-btn">Continue booking</a>
+                <a href="https://www.wakeupcopenhagen.com/" class="see-hotel-btn" target="_blank">See hotel</a>
               </div>
             </article>
           </div>
@@ -129,5 +159,6 @@
         </div>
       </div>
     </footer>
+    <script src="recovery-booking.js"></script>
   </body>
 </html>

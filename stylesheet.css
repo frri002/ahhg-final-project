@@ -338,13 +338,62 @@ footer {
 
 .recovery-map {
   width: 100%;
+  position: relative;
 }
 
 .recovery-map img {
   width: 100%;
-  height: 520px;
+  height: 420px;
   object-fit: cover;
   border-radius: 4px;
+}
+
+.hotel-pin {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.map-dot {
+  width: 10px;
+  height: 10px;
+  background-color: #c6a458;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+}
+
+.map-label {
+  background-color: #ffffff;
+  color: #42362c;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.phoenix-pin {
+  top: 55%;
+  left: 50%;
+}
+
+.nyhavn-pin {
+  top: 82%;
+  left: 56%;
+}
+
+.strand-pin {
+  top: 88%;
+  left: 10%;
+}
+
+.wakeup-pin {
+  top: 47%;
+  left: 30%;
+}
+
+.phoenix-pin .map-dot {
+  background-color: #163759;
 }
 
 .alternatives {
