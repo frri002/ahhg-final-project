@@ -53,7 +53,7 @@ nav a {
 
 .book-btn {
   background-color: #c6a458;
-  color: #ffffff;
+  color: #42362c;
   padding: 12px 24px;
   border-radius: 4px;
   text-decoration: none;
@@ -259,6 +259,20 @@ img {
   border-radius: 4px;
 }
 
+.rooms-text h2,
+.experience-text h2,
+.location-text h2 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.rooms-text p,
+.experience-text p,
+.location-text p {
+  margin-top: 0;
+  margin-bottom: 28px;
+}
+
 footer {
   background-color: #42362c;
   color: #fbf7f0;
@@ -272,10 +286,14 @@ footer {
   justify-content: space-between;
   align-items: center;
 }
+.footer-logo img {
+  width: 180px;
+  height: auto;
+}
 
-.footer-social {
-  display: flex;
-  gap: 12px;
+.footer-content p {
+  margin: 6px 0;
+  font-size: 14px;
 }
 
 /* Recovery-booking side */
@@ -808,6 +826,11 @@ footer {
 
   .location-content {
     grid-template-columns: 1fr;
+  }
+  .rooms-text h2,
+  .experience-text h2,
+  .location-text h2 {
+    font-size: 28px;
   }
 
   .recovery-content {

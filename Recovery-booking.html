@@ -3,9 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Student project demonstrating a hotel booking recovery solution for Phoenix Copenhagen." />
     <title>Recovery Booking</title>
+    <link rel="icon" type="image/png" href="images/Logo2.png" />
     <link rel="stylesheet" href="stylesheet.css" />
-    <link rel="stylesheet" href="https://use.typekit.net/scw0jtx.css">
+    <link rel="stylesheet" href="https://use.typekit.net/scw0jtx.css" />
   </head>
   <body>
     <header>
@@ -28,6 +30,21 @@
       </div>
     </header>
     <main>
+      <section class="booking-search-summary">
+        <div class="booking-item">
+          <strong>Dates</strong>
+          <span>2 Dec, 2026 - 3 Dec, 2026</span>
+        </div>
+        <div class="booking-item">
+          <strong>Guests</strong>
+          <span>2 Adults</span>
+        </div>
+        <div class="booking-item">
+          <strong>Room Type</strong>
+          <span>1 Room</span>
+        </div>
+        <a href="" class="edit-btn">Edit</a>
+      </section>
       <section class="no-availability">
         <h1>No availability at Phoenix Copenhagen</h1>
         <p>We found available nearby hotels for your stay.</p>
@@ -51,7 +68,7 @@
             </label>
           </div>
           <div class="filter-group">
-            <h3>Price (per night)</h3>
+            <h3><label for="price">Price (per night)</label></h3>
             <input type="range" id="price" min="700" max="1300" step="50" value="1300" />
             <div class="price-labels">
               <span>DKK 700</span>
@@ -152,16 +169,20 @@
     </main>
     <footer>
       <div class="footer-content">
-        <div class="footer-social">
-          <span class="social-circle"></span>¨
-          <span class="social-circle"></span>
+        <div class="footer-logo">
+          <img src="images/Logo2.png" alt="Phoenix Copenhagen" />
         </div>
+
         <div class="footer-info">
-          <p>CVR: XXX XX XXXXX</p>
+          <h3>Find us</h3>
+          <p>Bredgade 37</p>
+          <p>1260 Copenhagen K, Denmark</p>
         </div>
+
         <div class="footer-contact">
-          <p>+45 XX XX XX XX</p>
-          <p>phoenix@arp-hansen.dk</p>
+          <h3>Contact</h3>
+          <p>+45 33 95 95 00</p>
+          <p>phoenixcopenhagen@arp-hansen.dk</p>
         </div>
       </div>
     </footer>
