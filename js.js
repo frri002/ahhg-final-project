@@ -57,5 +57,4 @@ if (document.querySelector("#refundable-rate").checked) {
 }
 
 document.querySelector("#summary-total").textContent = "DKK " + total;
-
 }
